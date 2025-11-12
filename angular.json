@@ -28,10 +28,12 @@
               }
             ],
             "styles": [
-              "src/styles.css",
+              "src/assets/vendor/bootstrap/css/bootstrap.min.css",
               "src/assets/vendor/bootstrap-select/dist/css/bootstrap-select.min.css",
               "src/assets/vendor/animate/animate.css",
-              "src/assets/css/style.css"
+              "src/assets/icons/font-awesome/css/all.min.css",
+              "src/assets/css/style.css",
+              "src/styles.css"
             ],
             "scripts": [
               "src/assets/js/jquery.min.js",
@@ -97,11 +99,12 @@
               }
             ],
             "styles": [
-              "src/styles.css",
+              "src/assets/vendor/bootstrap/css/bootstrap.min.css",
               "src/assets/vendor/bootstrap-select/dist/css/bootstrap-select.min.css",
               "src/assets/vendor/animate/animate.css",
+              "src/assets/icons/font-awesome/css/all.min.css",
               "src/assets/css/style.css",
-              "src/styles.css" 
+              "src/styles.css"
             ],
             "scripts": [
               "src/assets/js/jquery.min.js",
@@ -116,15 +119,6 @@
     }
   }
 }
-
-
-
-
-
-
-
-
-
 
 
 
