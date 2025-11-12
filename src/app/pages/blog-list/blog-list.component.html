@@ -1,0 +1,143 @@
+<!-- Banner Section -->
+<div class="dz-bnr-inr style-1 text-center">
+  <div class="container">
+    <div class="dz-bnr-inr-entry">
+      <h1>Blog List Sidebar</h1>
+      <p class="text">Transfer USD, EUR, or Crypto and start trading today!</p>
+
+      <!-- Breadcrumb -->
+      <nav aria-label="breadcrumb" class="breadcrumb-row">
+        <ul class="breadcrumb">
+          <li class="breadcrumb-item">
+            <a routerLink="/">Home</a>
+          </li>
+          <li class="breadcrumb-item active" aria-current="page">
+            Blog List Sidebar
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+
+  <img class="bg-shape1" src="assets/images/home-banner/shape1.png" alt="" />
+  <img class="bg-shape2" src="assets/images/home-banner/shape1.png" alt="" />
+  <img class="bg-shape3" src="assets/images/home-banner/shape3.png" alt="" />
+  <img class="bg-shape4" src="assets/images/home-banner/shape3.png" alt="" />
+</div>
+
+<!-- Blog List Section -->
+<section class="content-inner bg-white">
+  <div class="container">
+    <div class="row">
+      <!-- Blog Listing -->
+      <div class="col-xl-8 col-lg-8">
+        <div class="row">
+          <div class="col-lg-12 m-b40" *ngFor="let post of blogPosts">
+            <div class="dz-card style-1 blog-half">
+              <div class="dz-media">
+                <a [routerLink]="['/blog-details', post.id]">
+                  <img [src]="post.image" alt="" />
+                </a>
+                <ul class="dz-badge-list">
+                  <li><span class="dz-badge">{{ post.date }}</span></li>
+                </ul>
+                <a [routerLink]="['/blog-details', post.id]" class="btn btn-secondary">Read More</a>
+              </div>
+
+              <div class="dz-info">
+                <div class="dz-meta">
+                  <ul>
+                    <li class="post-author">
+                      <a href="javascript:void(0);">
+                        <img [src]="post.authorImg" alt="" />
+                        <span>{{ post.author }}</span>
+                      </a>
+                    </li>
+                    <li class="post-date">{{ post.date }}</li>
+                  </ul>
+                </div>
+
+                <h4 class="dz-title">
+                  <a [routerLink]="['/blog-details', post.id]">{{ post.title }}</a>
+                </h4>
+                <p class="m-b0">{{ post.description }}</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Pagination Placeholder -->
+          <div class="col-xl-12 col-lg-12 m-b30 text-center">
+            <p>Pagination will be added later...</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sidebar -->
+      <div class="col-xl-4 col-lg-4">
+        <aside class="side-bar sticky-top right">
+
+          <!-- Search -->
+          <div class="widget">
+            <div class="widget-title">
+              <h4 class="title">Search</h4>
+            </div>
+            <div class="search-bx">
+              <input class="form-control" placeholder="Search..." type="text" />
+            </div>
+          </div>
+
+          <!-- Categories -->
+          <div class="widget widget_categories">
+            <div class="widget-title">
+              <h4 class="title">Categories</h4>
+            </div>
+            <ul>
+              <li *ngFor="let cat of categories">
+                <a href="javascript:void(0);">{{ cat }}</a>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Recent Posts -->
+          <div class="widget recent-posts-entry">
+            <div class="widget-title">
+              <h4 class="title">Recent Post</h4>
+            </div>
+
+            <div class="widget-post-bx">
+              <div class="widget-post clearfix" *ngFor="let item of recentPosts">
+                <div class="dz-media">
+                  <img [src]="item.image" alt="" />
+                </div>
+                <div class="dz-info">
+                  <h6 class="title">
+                    <a [routerLink]="['/blog-details', item.id]">{{ item.title }}</a>
+                  </h6>
+                  <div class="dz-meta">
+                    <ul>
+                      <li class="post-date">{{ item.date }}</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Tags -->
+          <div class="widget widget_tag_cloud">
+            <div class="widget-title">
+              <h4 class="title">Popular Tags</h4>
+            </div>
+            <div class="tagcloud">
+              <a href="javascript:void(0);" *ngFor="let tag of tags">{{ tag }}</a>
+            </div>
+          </div>
+
+        </aside>
+      </div>
+    </div>
+  </div>
+</section>
+
+

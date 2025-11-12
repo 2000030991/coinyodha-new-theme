@@ -1,0 +1,189 @@
+<!--*******************
+        Preloader start
+********************-->
+<div id="loader"></div>
+<!--*******************
+        Preloader end
+********************-->
+
+<div class="page-wraper">
+
+	<!-- Header -->
+	<header class="site-header mo-left header header-transparent style-1">
+
+		<!-- Main Header -->
+		<div class="sticky-header main-bar-wraper navbar-expand-lg">
+			<div class="main-bar clearfix">
+				<div class="container clearfix">
+
+					<!-- Website Logo -->
+					<div class="logo-header">
+						<a routerLink="/" class="logo-dark"><img src="assets/images/logo.png" alt=""></a>
+						<a routerLink="/" class="logo-light"><img src="assets/images/logo-white.png" alt=""></a>
+					</div>
+					
+					<!-- Nav Toggle Button Strat -->
+					<button class="navbar-toggler collapsed navicon justify-content-end" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+						<span></span>
+						<span></span>
+						<span></span>
+					</button>
+					<!-- Nav Toggle Button End -->
+					
+					<!-- Extra Nav Start -->
+					<div class="extra-nav">
+						<div class="extra-cell">
+							<a class="btn btn-outline-primary text-white" routerLink="/login">Login</a>
+							<a class="btn btn-primary btn-gradient btn-shadow" routerLink="/register">Register</a>
+						</div>
+					</div>
+					<!-- Extra Nav End -->
+						
+					<div class="header-nav navbar-collapse collapse justify-content-end" id="navbarNavDropdown">
+						
+						<!-- Mobile Sidebar Logo -->
+						<div class="logo-header mostion">
+							<a routerLink="/" class="logo-dark"><img src="assets/images/logo.png" alt=""></a>
+						</div>
+						
+						<!-- Navbar nav -->
+						<ul class="nav navbar-nav navbar">
+							<li><a routerLink="/">Home</a></li>
+							<li><a routerLink="/about-us">About Us</a></li>
+							<li><a routerLink="/pricing">Pricing</a></li>
+							<li class="sub-menu-down"><a href="javascript:void(0);">Blog</a>
+								<ul class="sub-menu">
+									<li><a routerLink="/blog-list">Blog list</a></li>
+									<li><a routerLink="/blog-grid">Blog grid</a></li>
+									<li><a routerLink="/blog-details">Blog details</a></li>
+								</ul>
+							</li>
+							<li><a routerLink="/contact-us">Contact Us</a></li>
+						</ul>
+						
+						<!-- Mobile Sidebar bottom -->
+						<div class="header-bottom">
+							<div class="dz-social-icon">
+								<ul>
+									<li><a target="_blank" class="fab fa-facebook-f" href="https://www.facebook.com/"></a></li>
+									<li><a target="_blank" class="fab fa-twitter" href="https://twitter.com/"></a></li>
+									<li><a target="_blank" class="fab fa-linkedin-in" href="https://www.linkedin.com/"></a></li>
+									<li><a target="_blank" class="fab fa-instagram" href="https://www.instagram.com/"></a></li>
+								</ul>
+							</div>	
+						</div>
+						
+					</div>
+					
+				</div>
+			</div>
+
+		</div>
+		<!-- Main Header End -->
+
+	</header>
+	<!-- Header -->
+
+	<!-- ✅ ROUTER OUTLET FOR ALL PAGE CONTENT -->
+	<router-outlet></router-outlet>
+
+	<!-- Footer -->
+	<footer class="site-footer style-1" id="footer">
+		<img class="bg-shape1" src="assets/images/home-banner/shape1.png" alt="">
+
+		<div class="footer-top background-luminosity" style="background-image: url(assets/images/background/bg1.jpg)">
+			<div class="container">
+				<div class="row">
+					<div class="col-xl-4 col-lg-12 col-md-12 wow fadeInUp" data-wow-delay="0.2s">
+						<div class="widget widget_about">
+							<div class="footer-logo logo-white">
+								<a routerLink="/"><img src="assets/images/logo-white.png" alt=""></a>
+							</div>
+							<p>CryptoZone is a Crypto & Crypto Website by DexignZone lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et</p>
+							<div class="dz-social-icon transparent space-10">
+								<ul>
+									<li><a target="_blank" class="fab fa-facebook-f" href="https://www.facebook.com/"></a></li>
+									<li><a target="_blank" class="fab fa-instagram" href="https://www.instagram.com/"></a></li>
+									<li><a target="_blank" class="fab fa-twitter" href="https://twitter.com/"></a></li>
+									<li><a target="_blank" class="fab fa-youtube" href="https://youtube.com/"></a></li>
+								</ul>
+							</div>
+						</div>
+					</div>
+
+					<div class="col-xl-2 col-lg-4 col-md-4 col-sm-6 wow fadeInUp" data-wow-delay="0.4s">
+						<div class="widget widget_services">
+							<h4 class="widget-title">Other Links</h4>
+							<ul>
+								<li><a routerLink="/about-us">About Us</a></li>
+								<li><a routerLink="/pricing">Pricing Plan</a></li>
+								<li><a routerLink="/blog-list">Blog List</a></li>
+								<li><a routerLink="/blog-grid">Our Blogs</a></li>
+								<li><a routerLink="/contact-us">Contact Us</a></li>
+							</ul>
+						</div>
+					</div>
+
+					<div class="col-xl-3 col-lg-4 col-sm-6 wow fadeInUp" data-wow-delay="0.6s">
+						<div class="widget recent-posts-entry">
+							<h4 class="widget-title">Blog Posts</h4>
+							<div class="widget-post-bx">
+								<div class="widget-post clearfix">
+									<div class="dz-info">
+										<h6 class="title"><a routerLink="/blog-details">What is cryptocurrency and how does it work.</a></h6>
+										<span class="post-date"> JUNE 18, 2022</span>
+									</div>
+								</div>
+								<div class="post-separator"></div>
+								<div class="widget-post clearfix">
+									<div class="dz-info">
+										<h6 class="title"><a routerLink="/blog-details">A cryptocurrency is a digital currency.</a></h6>
+										<span class="post-date"> AUGUST 22, 2022</span>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+
+					<div class="col-xl-3 col-lg-4 col-sm-12 wow fadeInUp" data-wow-delay="0.8s">
+						<div class="widget widget_locations">
+							<h4 class="widget-title">Locations</h4>
+							<div class="clearfix">
+								<h6 class="title">Washington</h6>
+								<p>1559 Alabama Ave SE, DC 20032, Washington, USA</p>
+								<img src="assets/images/footer/world-map-with-flags1.png" alt="">
+							</div>
+						</div>
+					</div>
+
+				</div>
+			</div>
+
+		</div>
+
+		<div class="footer-bottom text-center">
+			<div class="container">
+				<span class="copyright-text">Copyright © 2022 
+					<a href="https://dexignzone.com/" target="_blank">DexignZone</a>. 
+					All rights reserved.
+				</span>
+			</div>
+		</div>
+	</footer>
+	<!-- Footer End -->
+
+	<!-- Bottom to top -->
+	<button class="scroltop icon-up" type="button"><i class="fas fa-arrow-up"></i></button>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+

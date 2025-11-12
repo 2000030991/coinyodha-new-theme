@@ -1,0 +1,69 @@
+<!-- Pricing Component -->
+<div class="page-content">
+  <!-- Banner -->
+  <div class="dz-bnr-inr style-1 text-center">
+    <div class="container">
+      <div class="dz-bnr-inr-entry">
+        <h1>Pricing Table</h1>
+        <p class="text">Transfer USD, EUR, or Crypto and start trading today!</p>
+        <!-- Breadcrumb -->
+        <nav aria-label="breadcrumb" class="breadcrumb-row">
+          <ul class="breadcrumb">
+            <li class="breadcrumb-item"><a routerLink="/">Home</a></li>
+            <li class="breadcrumb-item active" aria-current="page">Pricing Table</li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+    <img class="bg-shape1" src="assets/images/home-banner/shape1.png" alt="">
+    <img class="bg-shape2" src="assets/images/home-banner/shape1.png" alt="">
+    <img class="bg-shape3" src="assets/images/home-banner/shape3.png" alt="">
+    <img class="bg-shape4" src="assets/images/home-banner/shape3.png" alt="">
+  </div>
+
+  <!-- Pricing Section -->
+  <section class="content-inner pricing-plan-wrapper bg-primary-light">
+    <div class="container">
+      <div class="section-head text-center">
+        <h2 class="title">Awesome Pricing Plan for Cryptocurrency Business</h2>
+      </div>
+      <div class="row justify-content-center">
+        <div class="col-xl-4 col-lg-6 col-md-6 m-b30" *ngFor="let plan of pricingPlans">
+          <div class="pricingtable-wrapper box-hover style-1" [ngClass]="{ active: plan.active }">
+            <div class="pricingtable-inner">
+              <div *ngIf="plan.popular" class="tagline">POPULAR</div>
+              <h4 class="pricingtable-title">
+                <img [src]="plan.icon" width="28" height="28" alt="{{ plan.title }}" />
+                {{ plan.title }}
+              </h4>
+              <p>{{ plan.subtitle }}</p>
+              <div class="pricingtable-price">
+                <h2 class="pricingtable-bx text-primary">
+                  <span>$</span>{{ plan.price }}<small>/ Per Month</small>
+                </h2>
+                <div class="days-label bg-primary">Try 7 Days for free</div>
+                <h6>{{ plan.description }}</h6>
+              </div>
+              <ul class="pricingtable-features">
+                <li *ngFor="let feature of plan.features">
+                  <i class="fa fa-check text-primary"></i>
+                  <span>{{ feature }}</span>
+                </li>
+              </ul>
+            </div>
+            <div class="pricingtable-footer">
+              <a routerLink="/contact-us" class="btn">See all features</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+
+
+
+
+
+
